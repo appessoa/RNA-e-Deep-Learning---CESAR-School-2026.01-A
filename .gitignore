@@ -1,0 +1,3 @@
+# Datasets baixados automaticamente pelos notebooks (sklearn, torchvision, etc.)
+# Não precisam ser versionados: cada notebook os baixa de novo se faltarem.
+**/data/
